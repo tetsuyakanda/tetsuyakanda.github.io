@@ -9,7 +9,7 @@ const Contents = ({ cite, lang }) => {
   if (!cite.issued.date_parts[0][1]) {
     return (
       <span>
-        {cite.container_title} (<FormattedMessage id="toAppear" />)
+        {cite.container_title} (<FormattedMessage id="accepted" />)
       </span>
     );
   } else
