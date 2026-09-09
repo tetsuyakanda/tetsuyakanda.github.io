@@ -13,10 +13,10 @@
     "gatsby-plugin-styled-components": "^6.16.0",
     "prop-types": "^15.8.1",
     "ptz-i18n": "^1.0.0",
-    "react": "^19.2.7",
-    "react-dom": "^19.2.7",
-    "react-intl": "^10.1.18",
-    "styled-components": "^6.4.4"
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "react-intl": "^10.1.23",
+    "styled-components": "^6.5.3"
   },
   "devDependencies": {
     "@mdx-js/react": "^2.3.0",
@@ -28,7 +28,7 @@
     "gatsby-source-filesystem": "^5.16.0",
     "gatsby-transformer-sharp": "^5.16.0",
     "gh-pages": "^6.3.0",
-    "prettier": "^3.8.1"
+    "prettier": "^3.9.6"
   },
   "keywords": [
     "gatsby"
