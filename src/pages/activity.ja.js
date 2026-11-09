@@ -7,6 +7,7 @@ import propTypes from "../components/defaultPropTypes";
 
 import ServiceMDX from "../data/activity/service.ja.mdx";
 import AwardsMDX from "../data/activity/awards.ja.mdx";
+import BudgetMDX from "../data/activity/budget.ja.mdx";
 import ToolsMDX from "../data/activity/tools.ja.mdx";
 import VisitMDX from "../data/activity/visit.ja.mdx";
 
@@ -15,6 +16,7 @@ const ServicePage = ({ location }) => (
     <h1>かつどう：各種活動</h1>
     <ServiceMDX />
     <AwardsMDX />
+    <BudgetMDX />
     <ToolsMDX />
     <VisitMDX />
   </Layout>
