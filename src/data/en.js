@@ -8,6 +8,7 @@ module.exports = {
   publications: "Publications",
   lecture: "Teaching",
   others: "others",
+  lab: "Laboratory",
   contact: "contact",
   sns: "Link",
   conf: "International Conference and Workshop Papers",

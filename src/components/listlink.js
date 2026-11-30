@@ -2,17 +2,23 @@ import React from "react";
 import PropTypes from "prop-types";
 import styled from "styled-components";
 import { Link } from "gatsby";
+import A from "./A";
 
 import { FormattedMessage } from "react-intl";
 
 const ListLink = ({ menu, langKey }) => {
   const links = menu.map((item) => {
-    const slug = `/${langKey}${item.slug}`;
+    const isExternal = item.slug.startsWith("http");
+    const href = isExternal ? item.slug : `/${langKey}${item.slug}`;
     return (
       <FormattedMessage key={item.label} id={item.label}>
         {(label) => (
-          <Li key={langKey}>
-            <MenuLink to={slug}>{label}</MenuLink>
+          <Li key={item.label}>
+            {isExternal ? (
+              <ExternalLink href={href}>{label}</ExternalLink>
+            ) : (
+              <MenuLink to={href}>{label}</MenuLink>
+            )}
           </Li>
         )}
       </FormattedMessage>
@@ -31,6 +37,12 @@ const Li = styled.li`
 `;
 
 const MenuLink = styled(Link)`
+  padding: 10px;
+  color: mintcream;
+  font-weight: bolder;
+`;
+
+const ExternalLink = styled(A)`
   padding: 10px;
   color: mintcream;
   font-weight: bolder;

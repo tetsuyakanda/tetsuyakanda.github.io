@@ -17,6 +17,7 @@ module.exports = {
       { label: "activity", slug: "/activity/" },
       { label: "lecture", slug: "/lecture/" },
       { label: "others", slug: "/others/" },
+      { label: "lab", slug: "https://ndsu-sel.github.io/" },
     ],
     basePath: `/`,
     social: {

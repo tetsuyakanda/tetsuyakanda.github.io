@@ -8,6 +8,7 @@ module.exports = {
   publications: "ろんぶん",
   lecture: "じゅぎょう",
   others: "そのほか",
+  lab: "けんきゅうしつ",
   contact: "連絡先",
   sns: "リンク",
   conf: "国際会議・ワークショップ",
