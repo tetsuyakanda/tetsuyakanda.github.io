@@ -21,6 +21,7 @@ const IndexPage = ({ location }) => (
       <br />
       <A href="https://www.ndsu.ac.jp/english/index.html">Notre Dame Seishin University, Japan</A>
     </p>
+    <p><A href="https://ndsu-sel.github.io/">Software Engineering Lab.</A></p>
     <div style={{ maxWidth: `300px`, marginBottom: `1.45rem` }}>
       <MyImage />
     </div>

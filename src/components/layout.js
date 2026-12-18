@@ -15,7 +15,7 @@ import { MDXProvider } from "@mdx-js/react"
 
 import "../styles/theme.css"
 
-import A from "../components/A";
+import A from "./A";
 import Header from "./header";
 import en from "../data/en";
 import ja from "../data/ja";
